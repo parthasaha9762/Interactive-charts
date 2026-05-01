@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chart Dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<nav>
+    <h2>Chart Dashboard</h2>
+
+    <div class="nav-right">
+        <ul>
+            <li>Home</li>
+            <li>Analytics</li>
+            <li>Reports</li>
+            <li>Contact</li>
+        </ul>
+
+        <!-- Dark Mode Toggle -->
+        <div class="toggle-wrapper">
+            <div class="toggle" onclick="toggleDarkMode()">
+                <div class="toggle-circle" id="toggleIcon">☀️</div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<header>
+    <h1>Business Analytics Dashboard</h1>
+    <p>Revenue • Expense • Profit Insights</p>
+</header>
+
+<section class="charts-wrapper">
+
+<div class="chart-card" onclick="openPopup('line')">
+    <div class="chart-title">Line Chart</div>
+    <div class="chart-container">
+        <canvas id="lineChart"></canvas>
+    </div>
+</div>
+
+<div class="chart-card" onclick="openPopup('bar')">
+    <div class="chart-title">Bar Chart</div>
+    <div class="chart-container">
+        <canvas id="barChart"></canvas>
+    </div>
+</div>
+
+<div class="chart-card" onclick="openPopup('pie')">
+    <div class="chart-title">Pie Chart</div>
+    <div class="chart-container">
+        <canvas id="pieChart"></canvas>
+    </div>
+</div>
+
+</section>
+
+<footer>© 2026 Chart Dashboard</footer>
+
+<!-- Popup -->
+<div class="popup" id="popup">
+    <div class="popup-content">
+        <span class="close-btn" onclick="closePopup()">×</span>
+        <h2 id="popupTitle"></h2>
+        <div class="popup-chart">
+            <canvas id="popupCanvas"></canvas>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
